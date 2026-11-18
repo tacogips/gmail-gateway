@@ -18,9 +18,9 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/apple/swift-crypto.git", from: "5.0.3"),
-    .package(url: "https://github.com/tacogips/google-gateway-auth.git", revision: "48e0112fb5eb057cf012194cfffaa2581ba29d76"),
+    .package(url: "https://github.com/tacogips/google-gateway-auth.git", revision: "40b310cd6f2abeb2ae8a770643408bd161795417"),
     .package(url: "https://github.com/tacogips/gateway-sdk-kit.git", exact: "0.1.1"),
-    .package(url: "https://github.com/tacogips/google-service-gateway.git", revision: "790a6b21def1a11fe50fae57ce503b16d3b002c9")
+    .package(url: "https://github.com/tacogips/google-service-gateway.git", revision: "dc799e4718d74742aac4687b673f5a9b4e444d5e")
   ],
   targets: [
     .target(name: "GmailGatewayPlatform"),
