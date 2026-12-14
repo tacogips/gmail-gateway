@@ -1,18 +1,26 @@
 {
   "files": [
-    ".pre-commit-config.yaml",
     ".agents/skills/apple-notarization-setup/SKILL.md",
     ".agents/skills/homebrew-release/SKILL.md",
     ".agents/skills/ios-ipados-app-deploy/SKILL.md",
     ".agents/skills/macos-cask-release/SKILL.md",
+    ".claude/skills/swift-coding-agent/SKILL.md",
+    ".codex/skills/apple-notarization-setup/SKILL.md",
+    ".codex/skills/homebrew-release/SKILL.md",
+    ".codex/skills/ios-ipados-app-deploy/SKILL.md",
+    ".codex/skills/macos-cask-release/SKILL.md",
     ".codex/skills/swift-coding-agent/SKILL.md",
+    ".envrc",
     ".github/workflows/gitleaks.yml",
     ".github/workflows/linux-amd64-build.yml",
     ".gitignore",
+    ".pre-commit-config.yaml",
     ".swiftlint.yml",
     "AGENTS.md",
     "Package.swift",
     "README.md",
+    "Sources/GmailGatewayCore/Command.swift",
+    "Sources/GmailGatewayCore/Version.swift",
     "Sources/GmailGatewayDraft/main.swift",
     "Sources/GmailGatewayReader/main.swift",
     "Sources/GmailGatewaySender/main.swift",
@@ -34,6 +42,7 @@
     "scripts/build-homebrew-release.sh",
     "scripts/release-homebrew-cask-local.sh",
     "scripts/render-homebrew-cask.sh",
-    "scripts/render-homebrew-formula.sh"
+    "scripts/render-homebrew-formula.sh",
+    "verification/Smoke.lean"
   ]
 }
